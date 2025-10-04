@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - TravelGo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: black;
+      padding: 12px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .navbar .logo {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #ff6b00;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #ff6b00;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: #ff6b00;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #ccc;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Section Cards */
+    .section {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 250px;
+      background: #000;
+      border: 3px solid #ff6b00;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      color: #ff6b00;
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #ccc;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* Team Members */
+    .team-member {
+      text-align: center;
+    }
+
+    .team-member img {
+      width: 100%;
+      max-width: 200px;
+      border-radius: 50%;
+      border: 3px solid #ff6b00;
+      margin-bottom: 10px;
+    }
+
+    .team-member h3 {
+      color: #ff6b00;
+      margin-bottom: 5px;
+    }
+
+    .team-member p {
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">✈ TravelGo</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="mkc.html">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>About TravelGo</h1>
+    <p>
+      At TravelGo, we specialize in creating personalized and unforgettable travel experiences. 
+      Our expert agents leverage years of industry knowledge to design custom itineraries, 
+      from vibrant cultural tours and adventurous expeditions to relaxing beachfront getaways. 
+      We handle all the complexities, securing the best deals on flights and accommodations 
+      while providing tailored recommendations and comprehensive travel support for a seamless journey.
+    </p>
+  </div>
+
+  <!-- Key Features Section -->
+  <div class="section">
+    <div class="card">
+      <h2>Customized Itineraries</h2>
+      <p>Every trip is tailored to your preferences, ensuring unique and memorable experiences.</p>
+    </div>
+    <div class="card">
+      <h2>Expert Guides</h2>
+      <p>Our knowledgeable travel experts provide insights and guidance to make your journey smooth and enriching.</p>
+    </div>
+    <div class="card">
+      <h2>Best Deals</h2>
+      <p>We secure the most competitive rates on flights, hotels, and activities, giving you more value for your money.</p>
+    </div>
+  </div>
+
+  <!-- Team Section -->
+  <div class="section">
+    <div class="card team-member">
+      <img src="round-gray-circle-with-human-silhouette-dark-gray-shadow-bottom-isolated_213497-4908.jpg" alt="John Doe">
+      <h3>Rajeev Pandey</h3>
+      <p>Founder & CEO</p>
+    </div>
+    </div>
+
+</body>
+</html>

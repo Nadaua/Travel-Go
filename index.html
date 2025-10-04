@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      margin: 0;
+      padding: 0;
+      color: white; background-color: black;
+      text-decoration: none;
+      
+      
+    }
+    .navbar {
+      background:black;
+      padding: 12px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .navbar .logo {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #ff6b00;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+      border: 5px #e55a00;
+    }
+
+    .navbar ul li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #ff6b00;
+    }
+    .hero{
+        padding-right: 45px;
+        width: 650px;
+        border-radius: 20px;
+        color:#ff6b00;
+        background-color: #000;
+        border: 5px solid #ff6b00;
+        height: 600px;
+        margin-left:20px;
+
+    }
+    .hero h1{
+        font-size: 70px;
+        font-family: 'Times New Roman', Times, serif;
+        padding-left: 30px;
+        
+        border-radius: 25px;
+        color: #e55a00;
+    }
+    .hero p{
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+        padding-left: 30px;
+        
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 40px;
+      width: 90%;
+      max-width: 1300px;
+      padding-left:50px;
+    }
+
+    .card {
+      border-radius: 15px;
+      overflow: hidden;
+      background: #000;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    }
+
+    .card-image {
+      position: relative;
+      height: 340px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .card-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2), transparent);
+    }
+
+    .card-info {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      z-index: 2;
+    }
+
+    .card-info h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .card-info p {
+      margin: 2px 0 0;
+      font-size: 0.9rem;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+
+    .rating span {
+      font-size: 0.9rem;
+    }
+
+    .description {
+      font-size: 0.85rem;
+      color: #ccc;
+      margin-bottom: 12px;
+    }
+
+    .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    .btn {
+      background: #ff6b00;
+      color: white;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e55a00;
+    }
+
+    .star {
+      color: gold;
+      font-size: 1rem;
+    }
+       .villan-btn {
+        display: inline-block;
+        padding: 12px 25px;
+        background: #ff6b00;
+        color: white;
+        font-size: 1.1rem;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 25px;
+        text-align: center;
+        transition: background 0.3s;
+        position: relative;
+        left: 80px;
+    }
+
+    .villan-btn:hover {
+        background: #e55a00;
+    }
+
+    /* Ensure hero text wraps nicely on smaller screens */
+    @media (max-width: 1100px) {
+        .hero, .villan {
+            min-width: 100%;
+        }
+    }
+    .villan{
+        height: 440px;
+        width: 440px;
+        border:   5px solid #ff6b00;
+        position: relative;
+        left: 1000px;
+        bottom: 1000px;
+        border-radius: 20px;
+        color: #ff6b00;
+        font-family: 'Times New Roman', Times, serif;
+        margin-left: 10px;
+        font-size: x-large;
+    }
+    .video-container {
+  margin-top: 100px;
+  margin-bottom: 120px;
+  position:relative;
+  left: 220px;
+  bottom: 342px;
+}
+
+
+    
+  </style>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">✈ TravelGo</div>
+    <ul>
+      <li><i class="fa fa-home"></i><a href="index.html">Home</a></li>
+      <li><i class="fa fa-map-marked-alt"></i><a href="destination.html">Destinations</a></li>
+      <li><i class="fa fa-info-circle"></i><a href="aboutus.html">About Us</a></li>
+      <li><i class="fa fa-user-plus"></i><a href="mkc.html">Sign Up</a></li>
+    </ul>
+  </nav>
+<div class="hero">
+    <h1>Welcome to TravelGo, <br>Travel with us and make endless<br> memories.</h1>
+    <p>Explore exciting offers and discover the best travel destinations around the world with us.</p>
+    
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+  <div class="container">
+ 
+    <div class="card">
+      <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80');">
+        <div class="card-info">
+          <h2>Paris & London</h2>
+          <p>4 Nights / 3 Days</p>
+        </div>
+      </div>
+      <div class="card-content">
+        <div class="rating">
+          <span class="star">★</span>
+          <span>8.9</span>
+        </div>
+        <p class="description">
+          Explore the romantic streets of Paris and the historic charm of London in one trip.
+        </p>
+        <div class="bottom">
+          <span class="price">$1299</span>
+          <a href="signup.html" class="btn">Explore</a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Tokyo -->
+    <div class="card">
+      <div class="card-image" style="background-image: url('iStock-1146262403.avif');">
+        <div class="card-info">
+          <h2>Tokyo, Japan</h2>
+          <p>5 Nights / 4 Days</p>
+        </div>
+      </div>
+      <div class="card-content">
+        <div class="rating">
+          <span class="star">★</span>
+          <span>9.2</span>
+        </div>
+        <p class="description">
+          Experience the neon lights, ancient temples, and vibrant culture of Tokyo.
+        </p>
+        <div class="bottom">
+          <span class="price">$1599</span>
+          <a href="signup.html" class="btn">Explore</a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- New Delhi (Taj Mahal) -->
+    <div class="card">
+      <div class="card-image" style="background-image: url('istockphoto-155096944-612x612.jpg');">
+        <div class="card-info">
+          <h2>New Delhi, India</h2>
+          <p>6 Nights / 5 Days</p>
+        </div>
+      </div>
+      <div class="card-content">
+        <div class="rating">
+          <span class="star">★</span>
+          <span>9.9</span>
+        </div>
+        <p class="description">
+          Visit the iconic Taj Mahal and explore the rich history of New Delhi.
+        </p>
+        <div class="bottom">
+          <span class="price">$1999</span>
+          <a href="signup.html" class="btn">Explore</a>
+
+        </div>
+      </div>
+    </div>
+     <div class="card">
+      <div class="card-image" style="background-image: url('statue-liberty-over-scene-new-600nw-1476328154.webp');">
+        <div class="card-info">
+          <h2>New York, USA</h2>
+          <p>3 Nights / 4 Days</p>
+        </div>
+      </div>
+      <div class="card-content">
+        <div class="rating">
+          <span class="star">★</span>
+          <span>9.5</span>
+        </div>
+        <p class="description">
+          Iconic Cities, Breathtaking Nature, Unforgettable Moments and land of Opportunity, Land of Wonder
+        </p>
+        <div class="bottom">
+          <span class="price">$2599</span>
+          <a href="signup.html" class="btn">Explore</a>
+
+        </div>
+      </div>
+    </div>
+  </div>
+   
+  <div class="villan">
+        <p style="margin-left: 15px;">We specialize in creating personalized and unforgettable travel experiences that go beyond the ordinary. Our expert agents leverage years of industry knowledge to design custom itineraries, from vibrant cultural tours and adventurous expeditions to relaxing beachfront getaways. We handle all the complexities, securing the best deals on flights and accommodations while providing tailored recommendations and comprehensive travel support to ensure a seamless and stress-free journey.</p>
+        
+        <div style="margin-top: 20px; display: flex; gap: 15px; flex-wrap: wrap;">
+            <a href="signup.html" class="villan-btn">Sign Up</a>
+            <a href="form.html" class="villan-btn">Make a Trip</a>
+        </div>
+    </div>
+
+</div>
+<div class="video-container" style="max-width:1100px; margin-bottom: 200px; border-radius:15px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.7); border:3px solid #ff6b00;">
+  <video width="100%" controls autoplay muted loop>
+    <source src="Screen Recording 2025-10-03 235718 (1).mp4" type="video/mp4">
+    Your browser does not support HTML video.
+  </video>
+</div>
+<h1 style="color: #ff6b00; text-align: center; font-family: Verdana, Geneva, Tahoma, sans-serif; font-size: larger;">THANK YOU. VISIT US AGAIN.</h1>
+
+
+<footer style="background:#000; color:white; padding:40px 20px; border-top:3px solid #ff6b00; margin-top:50px;">
+  <div style="max-width:1200px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:30px;">
+
+   
+    <div style="flex:1; min-width:200px;">
+      <h2 style="color:#ff6b00; font-size:1.5rem; margin-bottom:10px;">✈ TravelGo</h2>
+      <p style="color:#ccc; font-size:0.9rem; line-height:1.6;">
+        Explore the world with us. Personalized trips, best deals, and unforgettable experiences.
+      </p>
+    </div>
+    <div style="flex:1; min-width:150px;">
+      <h3 style="color:#ff6b00; margin-bottom:10px;">Quick Links</h3>
+      <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px;">
+        <li><a href="homepage.html" style="color:white; text-decoration:none;">Home</a></li>
+        <li><a href="destination.html" style="color:white; text-decoration:none;">Destinations</a></li>
+        <li><a href="aboutus.html" style="color:white; text-decoration:none;">About Us</a></li>
+        <li><a href="signup.html" style="color:white; text-decoration:none;">Sign Up</a></li>
+      </ul>
+    </div>
+
+    
+    <div style="flex:1; min-width:200px;">
+      <h3 style="color:#ff6b00; margin-bottom:10px;">Contact Us</h3>
+      <p style="color:#ccc; font-size:0.9rem; margin-bottom:8px;"><i class="fas fa-envelope"></i> info@travelgo.com</p>
+      <p style="color:#ccc; font-size:0.9rem;"><i class="fas fa-phone"></i> +1 234 567 890</p>
+    </div>
+    <div style="flex:1; min-width:150px;">
+      <h3 style="color:#ff6b00; margin-bottom:10px;">Follow Us</h3>
+      <div style="display:flex; gap:12px;">
+        <a href="#" style="color:white; font-size:1.2rem;"><i class="fab fa-instagram"></i></a>
+        <a href="#" style="color:white; font-size:1.2rem;"><i class="fab fa-youtube"></i></a>
+        <a href="#" style="color:white; font-size:1.2rem;"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" style="color:white; font-size:1.2rem;"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="text-align:center; margin-top:30px; color:#ccc; font-size:0.85rem;">
+    &copy; 2025 TravelGo. All Rights Reserved.
+  </div>
+</footer>
+</body>
+</html>
